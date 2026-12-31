@@ -20,8 +20,8 @@ Página web para la repostería de mi hermana. Permite ver el catálogo de postr
 - Formulario de pedido con validaciones
 - Notificación de pedidos por correo con EmailJS
 - Tecnologías: HTML, CSS, JavaScript
-- Ver el proyecto: [enlace de Netlify]
-- Código: [enlace al repositorio]
+- Ver el proyecto: https://6a4352bae91dd8d3baec8022--exquisite-starship-89f01f.netlify.app/
+- Código: https://github.com/MUGALDEJ/SweetGingerBakery
 
 ## Contacto
 

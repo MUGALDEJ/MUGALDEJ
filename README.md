@@ -10,7 +10,7 @@ Desarrolladora web en formación, apasionada por crear páginas bonitas, funcion
 - Git, GitHub y azure devops
 - SQL Server, Firebird, MySql
 
-## 🚀 Mis proyectos
+## Mis proyectos
 
 ### 🧁 Sweet Ginger Bakery
 Página web para la repostería de mi hermana. Permite ver el catálogo de postres, armar un carrito y enviar un pedido que llega por correo con los datos del cliente, los productos, las cantidades, la fecha de entrega y el total.

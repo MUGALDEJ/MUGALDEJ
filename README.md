@@ -1,16 +1,31 @@
-## Hi there 👋
+## ¡Hola! Soy Mariela
 
-<!--
-**MUGALDEJ/MUGALDEJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrolladora web en formación, apasionada por crear páginas bonitas, funcionales y fáciles de usar. 
 
-Here are some ideas to get you started:
+## Algunos de mis conocimientos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML y CSS
+- JavaScript, Python, Java, PHP, .NET
+- React
+- Git, GitHub y azure devops
+- SQL Server, Firebird, MySql
+
+## 🚀 Mis proyectos
+
+### 🧁 Sweet Ginger Bakery
+Página web para la repostería de mi hermana. Permite ver el catálogo de postres, armar un carrito y enviar un pedido que llega por correo con los datos del cliente, los productos, las cantidades, la fecha de entrega y el total.
+
+- Catálogo de productos cargado desde un archivo JSON
+- Carrito e historial de pedidos guardados en el navegador
+- Formulario de pedido con validaciones
+- Notificación de pedidos por correo con EmailJS
+- Tecnologías: HTML, CSS, JavaScript
+- Ver el proyecto: [enlace de Netlify]
+- Código: [enlace al repositorio]
+
+## Contacto
+
+- LinkedIn: www.linkedin.com/in/mariela-ugalde-jiménez-406880331
+- Ubicación: Costa Rica
+
+¡Gracias por pasar por mi perfil! 
